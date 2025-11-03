@@ -6,6 +6,15 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		5E5EB4AE2EB10C26003C6704 /* Auth in Frameworks */ = {isa = PBXBuildFile; productRef = 5E5EB4AD2EB10C26003C6704 /* Auth */; };
+		5E5EB4B02EB10C26003C6704 /* Functions in Frameworks */ = {isa = PBXBuildFile; productRef = 5E5EB4AF2EB10C26003C6704 /* Functions */; };
+		5E5EB4B22EB10C26003C6704 /* PostgREST in Frameworks */ = {isa = PBXBuildFile; productRef = 5E5EB4B12EB10C26003C6704 /* PostgREST */; };
+		5E5EB4B42EB10C26003C6704 /* Realtime in Frameworks */ = {isa = PBXBuildFile; productRef = 5E5EB4B32EB10C26003C6704 /* Realtime */; };
+		5E5EB4B62EB10C26003C6704 /* Storage in Frameworks */ = {isa = PBXBuildFile; productRef = 5E5EB4B52EB10C26003C6704 /* Storage */; };
+		5E5EB4B82EB10C26003C6704 /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = 5E5EB4B72EB10C26003C6704 /* Supabase */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		5E17F5822EA704DC00B13FAD /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -35,16 +44,6 @@
 			path = fixMyStreet;
 			sourceTree = "<group>";
 		};
-		5E17F5842EA704DC00B13FAD /* fixMyStreetTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = fixMyStreetTests;
-			sourceTree = "<group>";
-		};
-		5E17F58E2EA704DC00B13FAD /* fixMyStreetUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = fixMyStreetUITests;
-			sourceTree = "<group>";
-		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -52,6 +51,12 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				5E5EB4B22EB10C26003C6704 /* PostgREST in Frameworks */,
+				5E5EB4B02EB10C26003C6704 /* Functions in Frameworks */,
+				5E5EB4B82EB10C26003C6704 /* Supabase in Frameworks */,
+				5E5EB4AE2EB10C26003C6704 /* Auth in Frameworks */,
+				5E5EB4B62EB10C26003C6704 /* Storage in Frameworks */,
+				5E5EB4B42EB10C26003C6704 /* Realtime in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -76,8 +81,6 @@
 			isa = PBXGroup;
 			children = (
 				5E17F5712EA704D900B13FAD /* fixMyStreet */,
-				5E17F5842EA704DC00B13FAD /* fixMyStreetTests */,
-				5E17F58E2EA704DC00B13FAD /* fixMyStreetUITests */,
 				5E17F5702EA704D900B13FAD /* Products */,
 			);
 			sourceTree = "<group>";
@@ -112,6 +115,12 @@
 			);
 			name = fixMyStreet;
 			packageProductDependencies = (
+				5E5EB4AD2EB10C26003C6704 /* Auth */,
+				5E5EB4AF2EB10C26003C6704 /* Functions */,
+				5E5EB4B12EB10C26003C6704 /* PostgREST */,
+				5E5EB4B32EB10C26003C6704 /* Realtime */,
+				5E5EB4B52EB10C26003C6704 /* Storage */,
+				5E5EB4B72EB10C26003C6704 /* Supabase */,
 			);
 			productName = fixMyStreet;
 			productReference = 5E17F56F2EA704D900B13FAD /* fixMyStreet.app */;
@@ -129,9 +138,6 @@
 			);
 			dependencies = (
 				5E17F5832EA704DC00B13FAD /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				5E17F5842EA704DC00B13FAD /* fixMyStreetTests */,
 			);
 			name = fixMyStreetTests;
 			packageProductDependencies = (
@@ -152,9 +158,6 @@
 			);
 			dependencies = (
 				5E17F58D2EA704DC00B13FAD /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				5E17F58E2EA704DC00B13FAD /* fixMyStreetUITests */,
 			);
 			name = fixMyStreetUITests;
 			packageProductDependencies = (
@@ -195,6 +198,9 @@
 			);
 			mainGroup = 5E17F5662EA704D900B13FAD;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				5E5EB4AC2EB10C26003C6704 /* XCRemoteSwiftPackageReference "supabase-swift" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 5E17F5702EA704D900B13FAD /* Products */;
 			projectDirPath = "";
@@ -398,6 +404,8 @@
 				DEVELOPMENT_ASSET_PATHS = "\"fixMyStreet/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "We need location to get address of report.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "We need access to your photos to attach images to reports";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -426,6 +434,8 @@
 				DEVELOPMENT_ASSET_PATHS = "\"fixMyStreet/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "We need location to get address of report.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "We need access to your photos to attach images to reports";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -552,6 +562,50 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		5E5EB4AC2EB10C26003C6704 /* XCRemoteSwiftPackageReference "supabase-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/supabase-community/supabase-swift.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.5.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		5E5EB4AD2EB10C26003C6704 /* Auth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5E5EB4AC2EB10C26003C6704 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Auth;
+		};
+		5E5EB4AF2EB10C26003C6704 /* Functions */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5E5EB4AC2EB10C26003C6704 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Functions;
+		};
+		5E5EB4B12EB10C26003C6704 /* PostgREST */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5E5EB4AC2EB10C26003C6704 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = PostgREST;
+		};
+		5E5EB4B32EB10C26003C6704 /* Realtime */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5E5EB4AC2EB10C26003C6704 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Realtime;
+		};
+		5E5EB4B52EB10C26003C6704 /* Storage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5E5EB4AC2EB10C26003C6704 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Storage;
+		};
+		5E5EB4B72EB10C26003C6704 /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5E5EB4AC2EB10C26003C6704 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 5E17F5672EA704D900B13FAD /* Project object */;
 }
